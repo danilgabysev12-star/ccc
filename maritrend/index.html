@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MariTrend — ногтевая студия в Якутске</title>
+<meta name="description" content="Ногтевая студия MariTrend в Якутске: маникюр, педикюр, наращивание, дизайн и укрепление ногтей. ул. Орджоникидзе, 7/1.">
+<meta name="keywords" content="маникюр Якутск, наращивание ногтей Якутск, дизайн ногтей, MariTrend">
+<meta name="theme-color" content="#0d1014">
+<meta property="og:type" content="website">
+<meta property="og:title" content="MariTrend — ногтевая студия в Якутске">
+<meta property="og:description" content="Ногтевая студия MariTrend в Якутске: маникюр, педикюр, наращивание, дизайн и укрепление ногтей. ул. Орджоникидзе, 7/1.">
+<meta property="og:url" content="https://danilgabysev12-star.github.io/D.Studio/demos/maritrend/">
+<meta property="og:locale" content="ru_RU">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><rect width=%2264%22 height=%2264%22 rx=%2216%22 fill=%22#b9a6ff%22/><text x=%2232%22 y=%2244%22 font-family=%22Arial%22 font-size=%2232%22 font-weight=%22700%22 fill=%22#171129%22 text-anchor=%22middle%22>MT</text></svg>">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BeautySalon", "name": "MariTrend", "description": "Ногтевая студия MariTrend в Якутске: маникюр, педикюр, наращивание, дизайн и укрепление ногтей. ул. Орджоникидзе, 7/1.", "url": "https://danilgabysev12-star.github.io/D.Studio/demos/maritrend/", "telephone": "+79248669716", "address": {"@type": "PostalAddress", "streetAddress": "ул. Орджоникидзе, 7/1", "addressLocality": "Якутск", "addressCountry": "RU"}, "priceRange": "₽₽"}</script>
+<style>
+:root{
+  --bg:#0d1014;--surface:#151a20;--surface2:#1b222a;--ink:#eef2f7;
+  --muted:#9aa6b5;--accent:#b9a6ff;--accent2:#63e6be;
+  --accent-ink:#171129;--line:rgba(255,255,255,.10);--glow:rgba(185,166,255,.16);
+  --glass:#0d1014eb;
+}
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  background:var(--bg);color:var(--ink);line-height:1.55;overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:1;opacity:.035;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E")}
+a{color:inherit;text-decoration:none}
+svg{display:block}
+::selection{background:var(--accent);color:var(--accent-ink)}
+.wrap{width:min(1180px,calc(100% - 48px));margin-inline:auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:16px;top:16px;z-index:200;background:var(--accent);color:var(--accent-ink);padding:10px 16px;border-radius:10px}
+
+/* header */
+.hdr{position:sticky;top:0;z-index:60;background:var(--glass);backdrop-filter:blur(18px);
+  -webkit-backdrop-filter:blur(18px);border-bottom:1px solid var(--line);transition:.3s}
+.hdr.scrolled{box-shadow:0 12px 40px -24px rgba(0,0,0,.7)}
+.hdr-in{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:78px}
+.brand{display:flex;align-items:center;gap:12px;min-width:0}
+.mark{width:42px;height:42px;flex:0 0 42px;border-radius:13px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--accent),var(--accent2));color:var(--accent-ink);
+  font-weight:800;font-size:18px;letter-spacing:-.03em;box-shadow:0 10px 24px -12px var(--accent)}
+.brand b{display:block;font-size:15.5px;letter-spacing:-.01em;line-height:1.2}
+.brand i{display:block;font-style:normal;font-size:10.5px;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--muted);margin-top:3px}
+.nav{display:flex;align-items:center;gap:26px}
+.nav a{font-size:14px;color:var(--muted);position:relative;padding:6px 0;transition:color .2s}
+.nav a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:1px;background:var(--accent);transition:width .25s}
+.nav a:hover{color:var(--ink)}.nav a:hover::after{width:100%}
+.hdr-cta{display:flex;align-items:center;gap:10px}
+.tel-pill{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border:1px solid var(--line);
+  border-radius:999px;font-size:13.5px;font-weight:600;font-variant-numeric:tabular-nums;
+  transition:.25s;white-space:nowrap}
+.tel-pill:hover{border-color:var(--accent);color:var(--accent)}
+.tel-pill svg{width:15px;height:15px}
+.burger{display:none;width:42px;height:42px;border:1px solid var(--line);border-radius:12px;
+  background:transparent;color:var(--ink);cursor:pointer;place-items:center}
+.burger span{display:block;width:17px;height:1.5px;background:currentColor;margin:3.5px auto;transition:.25s}
+.mob{display:none;position:fixed;inset:78px 0 auto 0;z-index:55;background:var(--bg);
+  border-bottom:1px solid var(--line);padding:18px 24px 26px}
+.mob.open{display:block}
+.mob a{display:block;padding:13px 4px;border-bottom:1px solid var(--line);font-size:16px}
+.mob a:last-child{border:0}
+
+/* hero */
+.hero{position:relative;padding:86px 0 72px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:-30% -10% auto auto;width:70vw;height:70vw;
+  max-width:900px;max-height:900px;border-radius:50%;background:radial-gradient(circle,var(--glow),transparent 62%);
+  pointer-events:none;filter:blur(10px)}
+.hero::after{content:"";position:absolute;left:-12%;bottom:-40%;width:52vw;height:52vw;max-width:620px;max-height:620px;
+  border-radius:50%;background:radial-gradient(circle,var(--glow),transparent 65%);opacity:.7;pointer-events:none}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.08fr .92fr;gap:64px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:11px;letter-spacing:.17em;
+  text-transform:uppercase;color:var(--muted);font-weight:600}
+.dot{width:6px;height:6px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--glow);
+  animation:pulse 2.6s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.45}}
+h1{font-size:clamp(40px,5.2vw,70px);line-height:1.02;letter-spacing:-.045em;font-weight:800;
+  margin:20px 0 22px;text-wrap:balance}
+h1 em{font-style:normal;background:linear-gradient(100deg,var(--accent),var(--accent2));
+  -webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:clamp(15.5px,1.25vw,18.5px);color:var(--muted);max-width:50ch;line-height:1.65}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 27px;
+  border-radius:999px;background:var(--accent);color:var(--accent-ink);font-weight:650;font-size:15px;
+  border:1px solid transparent;cursor:pointer;transition:transform .22s,box-shadow .22s,background .22s;
+  box-shadow:0 16px 34px -16px var(--accent)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 22px 40px -18px var(--accent)}
+.btn:active{transform:translateY(0)}
+.btn svg{width:17px;height:17px}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line);box-shadow:none}
+.btn.ghost:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-2px)}
+.hero-facts{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:34px;font-size:13px;color:var(--muted)}
+.hero-facts span{display:inline-flex;align-items:center;gap:8px}
+.hero-facts svg{width:15px;height:15px;color:var(--accent)}
+
+/* hero card */
+.card{position:relative;border-radius:28px;padding:30px;overflow:hidden;
+  background:linear-gradient(160deg,var(--surface2),var(--surface));
+  border:1px solid var(--line);box-shadow:0 50px 90px -50px rgba(0,0,0,.75)}
+.card::before{content:attr(data-m);position:absolute;right:-18px;top:-52px;font-size:210px;
+  font-weight:800;line-height:1;color:var(--accent);opacity:.07;pointer-events:none;letter-spacing:-.06em}
+.card-top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.card-kicker{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.card-name{font-size:23px;font-weight:750;letter-spacing:-.02em;margin-top:8px}
+.card-role{font-size:12px;color:var(--muted);margin-top:3px}
+.chip{font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;padding:6px 10px;border-radius:999px;
+  border:1px solid var(--line);color:var(--muted);white-space:nowrap}
+.rate{display:flex;align-items:flex-end;gap:12px;margin-top:26px}
+.score{font-size:52px;font-weight:800;line-height:.95;letter-spacing:-.04em;color:var(--accent)}
+.score small{font-size:15px;color:var(--muted);font-weight:600;letter-spacing:0}
+.rate-meta{padding-bottom:5px}
+.stars{display:flex;gap:3px;color:var(--accent)}
+.stars svg{width:13px;height:13px;fill:currentColor;stroke:none}
+.rate-meta i{display:block;font-style:normal;font-size:11.5px;color:var(--muted);margin-top:4px}
+.card-div{border:0;border-top:1px solid var(--line);margin:22px 0}
+.card-row{display:flex;gap:11px;align-items:flex-start;font-size:13.5px;color:var(--muted);margin-bottom:12px}
+.card-row svg{width:16px;height:16px;flex:0 0 16px;color:var(--accent);margin-top:2px}
+.card-row b{color:var(--ink);font-weight:600}
+.card .btn{width:100%;margin-top:20px}
+.card-note{text-align:center;font-size:11px;color:var(--muted);margin-top:11px}
+.card-mark{display:grid;place-items:center;width:88px;height:88px;border-radius:24px;margin-bottom:22px;
+  background:linear-gradient(135deg,var(--accent),var(--accent2));color:var(--accent-ink);
+  font-size:34px;font-weight:800;box-shadow:0 20px 40px -20px var(--accent)}
+
+/* marquee */
+.marq{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:15px 0;overflow:hidden;position:relative;z-index:2}
+.track{display:flex;gap:42px;width:max-content;animation:slide 32s linear infinite;white-space:nowrap}
+.track span{font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.track i{color:var(--accent);font-style:normal;font-size:11px}
+@keyframes slide{to{transform:translateX(-50%)}}
+.marq:hover .track{animation-play-state:paused}
+
+/* sections */
+section{padding:96px 0;position:relative}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:28px;margin-bottom:46px;flex-wrap:wrap}
+.kicker{font-size:11px;letter-spacing:.19em;text-transform:uppercase;color:var(--accent);font-weight:700;margin-bottom:12px}
+h2{font-size:clamp(29px,3.5vw,44px);line-height:1.06;letter-spacing:-.035em;font-weight:780;text-wrap:balance}
+.sec-head p{color:var(--muted);font-size:14.5px;max-width:44ch;line-height:1.65}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.svc{position:relative;padding:27px 25px;border:1px solid var(--line);border-radius:20px;
+  background:linear-gradient(165deg,var(--surface),transparent);transition:.28s;overflow:hidden}
+.svc:hover{transform:translateY(-4px);border-color:var(--accent);background:var(--surface2)}
+.svc .num{position:absolute;top:22px;right:23px;font-size:11px;color:var(--muted);font-variant-numeric:tabular-nums;letter-spacing:.05em}
+.ico{width:44px;height:44px;border-radius:13px;display:grid;place-items:center;margin-bottom:18px;
+  background:var(--glow);color:var(--accent);border:1px solid var(--line)}
+.ico svg{width:21px;height:21px}
+.svc h3{font-size:16.5px;letter-spacing:-.015em;margin-bottom:8px;font-weight:680}
+.svc p{font-size:13.4px;color:var(--muted);line-height:1.62}
+
+/* why */
+.why-sec{background:linear-gradient(180deg,transparent,var(--surface),transparent)}
+.why-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:0 56px}
+.adv{display:grid;grid-template-columns:auto 1fr;gap:18px;padding:28px 0;border-top:1px solid var(--line)}
+.adv:last-child{border-bottom:1px solid var(--line)}
+.adv .n{font-size:12px;color:var(--accent);font-weight:700;letter-spacing:.08em;padding-top:3px}
+.adv h3{font-size:17px;margin-bottom:6px;letter-spacing:-.015em}
+.adv p{font-size:13.6px;color:var(--muted);line-height:1.6;max-width:44ch}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;counter-reset:s}
+.step{padding:28px;border:1px solid var(--line);border-radius:20px;background:var(--surface)}
+.step .n{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;margin-bottom:18px;
+  border:1px solid var(--accent);color:var(--accent);font-size:13px;font-weight:700}
+.step h3{font-size:16.5px;margin-bottom:7px}
+.step p{font-size:13.4px;color:var(--muted)}
+
+/* reviews */
+.rev{display:grid;grid-template-columns:.9fr 1.1fr;gap:0;border:1px solid var(--line);border-radius:26px;overflow:hidden;background:var(--surface)}
+.rev-l{padding:40px;border-right:1px solid var(--line);background:linear-gradient(150deg,var(--glow),transparent 70%)}
+.rev-l .score{font-size:64px}
+.rev-l .stars{margin:10px 0 6px}.rev-l .stars svg{width:16px;height:16px}
+.rev-l p{font-size:12.5px;color:var(--muted);margin-top:8px}
+.rev-r{padding:40px;display:flex;flex-direction:column;justify-content:center;gap:16px}
+.rev-r h3{font-size:22px;letter-spacing:-.02em}
+.rev-r p{font-size:14px;color:var(--muted);line-height:1.65}
+.rev-link{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;font-weight:600;color:var(--accent)}
+.rev-link svg{width:15px;height:15px;transition:transform .2s}
+.rev-link:hover svg{transform:translate(3px,-3px)}
+.quote{margin-top:26px;padding-left:18px;border-left:2px solid var(--accent);font-size:14px;color:var(--muted);font-style:italic}
+
+/* contact */
+.contact{display:grid;grid-template-columns:1fr .95fr;gap:56px;align-items:center}
+.contact h2{margin-bottom:16px}
+.contact .lead{max-width:40ch}
+.c-list{display:grid;gap:16px;margin-top:30px}
+.c-item{display:flex;gap:13px;align-items:flex-start}
+.c-item .ico{width:40px;height:40px;flex:0 0 40px;margin:0;border-radius:12px}
+.c-item .ico svg{width:18px;height:18px}
+.c-item span{display:block;font-size:10.5px;letter-spacing:.15em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.c-item b{display:block;font-size:15px;font-weight:620;margin-top:3px;line-height:1.4}
+.c-item a:hover{color:var(--accent)}
+.map{position:relative;min-height:360px;border-radius:26px;overflow:hidden;border:1px solid var(--line);
+  background:var(--surface);display:grid;place-items:center;isolation:isolate}
+.map::before{content:"";position:absolute;inset:0;z-index:-1;
+  background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
+  background-size:46px 46px;opacity:.55}
+.map::after{content:"";position:absolute;inset:0;z-index:-1;
+  background:radial-gradient(circle at 50% 45%,var(--glow),transparent 62%)}
+.pin{position:relative;width:74px;height:74px;border-radius:50%;display:grid;place-items:center;
+  background:var(--accent);color:var(--accent-ink);box-shadow:0 20px 40px -16px var(--accent);z-index:2}
+.pin svg{width:30px;height:30px}
+.pin::before,.pin::after{content:"";position:absolute;inset:0;border-radius:50%;border:1px solid var(--accent);
+  animation:ring 3s ease-out infinite}
+.pin::after{animation-delay:1.5s}
+@keyframes ring{0%{transform:scale(1);opacity:.7}100%{transform:scale(2.1);opacity:0}}
+.map-tag{position:absolute;bottom:20px;left:20px;right:20px;display:flex;align-items:center;justify-content:space-between;
+  gap:12px;padding:14px 16px;border-radius:16px;background:var(--glass);backdrop-filter:blur(14px);
+  border:1px solid var(--line);font-size:12.5px}
+.map-tag b{font-weight:620}
+.map-tag a{color:var(--accent);font-weight:600;white-space:nowrap}
+
+/* footer */
+footer{border-top:1px solid var(--line);padding:34px 0 40px;position:relative;z-index:2}
+.f-in{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;
+  font-size:12.5px;color:var(--muted)}
+.f-in a:hover{color:var(--accent)}
+.f-brand{display:flex;align-items:center;gap:10px}
+.f-brand .mark{width:30px;height:30px;flex:0 0 30px;border-radius:9px;font-size:13px}
+.f-note{max-width:46ch;line-height:1.55}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:1020px){
+  .hero-grid{grid-template-columns:1fr;gap:44px}
+  .card{max-width:480px}
+  .grid3{grid-template-columns:repeat(2,1fr)}
+  .rev{grid-template-columns:1fr}.rev-l{border-right:0;border-bottom:1px solid var(--line)}
+  .contact{grid-template-columns:1fr;gap:34px}
+  .nav,.hdr-cta .tel-pill{display:none}
+  .burger{display:grid}
+}
+@media (max-width:680px){
+  .wrap{width:calc(100% - 36px)}
+  section{padding:68px 0}
+  .hero{padding:54px 0 48px}
+  .grid3,.why-grid,.steps{grid-template-columns:1fr}
+  .why-grid{gap:0}
+  h1{letter-spacing:-.035em}
+  .hdr-in{min-height:68px}
+  .mob{inset:68px 0 auto 0}
+  .card{padding:24px}
+  .rev-l,.rev-r{padding:28px}
+  .sec-head{margin-bottom:32px}
+  .hero-facts{gap:8px 16px;font-size:12px}
+  .btn{padding:14px 22px}
+  .brand b{font-size:14px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+}
+
+</style>
+</head>
+<body>
+<a class="skip" href="#services">Перейти к содержанию</a>
+
+<header class="hdr" id="hdr">
+  <div class="wrap hdr-in">
+    <a class="brand" href="#top" aria-label="MariTrend — на главную">
+      <span class="mark">MT</span>
+      <span><b>MariTrend</b><i>ногтевая студия</i></span>
+    </a>
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="#services">Услуги</a>
+      <a href="#why">Почему мы</a>
+      <a href="#visit">Как записаться</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <div class="hdr-cta">
+      <a class="tel-pill" href="tel:+79248669716"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3.5h3l1.6 4-2 1.5a12 12 0 005.9 5.9l1.5-2 4 1.6v3a2 2 0 01-2.2 2A16.5 16.5 0 013.5 5.7 2 2 0 016.5 3.5z"/></svg>+7 (924) 866-97-16</a>
+      <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="mob">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mob" id="mob">
+  <a href="#services">Услуги</a>
+  <a href="#why">Почему мы</a>
+  <a href="#visit">Как записаться</a>
+  <a href="#reviews">Отзывы</a>
+  <a href="#contacts">Контакты</a>
+</div>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="dot"></span>Якутск · Орджоникидзе, 7/1</div>
+        <h1>Тренд начинается <em>с&nbsp;кончиков пальцев</em></h1>
+        <p class="lead">MariTrend — ногтевая студия, где следят за трендами и за качеством. Чистая форма, стойкое покрытие и дизайн под ваш стиль — без шаблонов и компромиссов.</p>
+        <div class="cta-row">
+          <a class="btn" href="tel:+79248669716"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3.5h3l1.6 4-2 1.5a12 12 0 005.9 5.9l1.5-2 4 1.6v3a2 2 0 01-2.2 2A16.5 16.5 0 013.5 5.7 2 2 0 016.5 3.5z"/></svg>Позвонить</a>
+          <a class="btn ghost" href="#services">Услуги</a>
+        </div>
+        <div class="hero-facts">
+          <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>Дизайн под ваш стиль</span>
+          <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>По предварительной записи</span>
+          <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 10-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>Якутск, ул. Орджоникидзе, 7/1</span>
+        </div>
+      </div>
+
+      <aside class="card" data-m="MT" aria-label="Краткая информация">
+        
+      <div class="card-mark">MT</div>
+      <div class="card-kicker">Визитка</div>
+      <div class="card-name">MariTrend</div>
+      <div class="card-role">ногтевая студия · Якутск</div>
+        <hr class="card-div">
+        <div class="card-row"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 10-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg><span><b>ул. Орджоникидзе, 7/1</b><br>Якутск</span></div>
+        <div class="card-row"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3.5h3l1.6 4-2 1.5a12 12 0 005.9 5.9l1.5-2 4 1.6v3a2 2 0 01-2.2 2A16.5 16.5 0 013.5 5.7 2 2 0 016.5 3.5z"/></svg><span>+7 (924) 866-97-16</span></div>
+        <div class="card-row"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg><span>Приём по записи — без ожидания в очереди</span></div>
+        <a class="btn" href="tel:+79248669716"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3.5h3l1.6 4-2 1.5a12 12 0 005.9 5.9l1.5-2 4 1.6v3a2 2 0 01-2.2 2A16.5 16.5 0 013.5 5.7 2 2 0 016.5 3.5z"/></svg>Позвонить</a>
+        <div class="card-note">Нажмите, чтобы записаться</div>
+      </aside>
+    </div>
+  </section>
+
+  <div class="marq" aria-hidden="true"><div class="track"><span>маникюр</span><i>✦</i><span>педикюр</span><i>✦</i><span>наращивание</span><i>✦</i><span>дизайн</span><i>✦</i><span>укрепление</span><i>✦</i><span>уход</span><i>✦</i><span>маникюр</span><i>✦</i><span>педикюр</span><i>✦</i><span>наращивание</span><i>✦</i><span>дизайн</span><i>✦</i><span>укрепление</span><i>✦</i><span>уход</span><i>✦</i></div></div>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">Услуги</div>
+          <h2>Всё, за чем приходят<br>в MariTrend</h2>
+        </div>
+        <p>Подберём услугу под ваш запрос и ритм жизни. Не знаете, что выбрать — позвоните, подскажем.</p>
+      </div>
+      <div class="grid3"><article class="svc reveal"><span class="num">01</span><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.6L19.5 10l-5.6 1.9L12 17.5l-1.9-5.6L4.5 10l5.6-1.4z"/></svg></div><h3>Маникюр</h3><p>Форма, кутикула и покрытие — аккуратно и с учётом особенностей ваших ногтей.</p></article>
+<article class="svc reveal"><span class="num">02</span><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s6 6.4 6 10.5A6 6 0 016 13.5C6 9.4 12 3 12 3z"/></svg></div><h3>Педикюр</h3><p>Эстетичный уход за стопами с вниманием к гигиене и комфорту.</p></article>
+<article class="svc reveal"><span class="num">03</span><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 13V5.5a1.5 1.5 0 013 0V11m0-5.5a1.5 1.5 0 013 0V11m0-4a1.5 1.5 0 013 0v7a6 6 0 01-6 6h-1a6 6 0 01-5-3l-2-3a1.7 1.7 0 012.7-2L8 13"/></svg></div><h3>Наращивание</h3><p>Длина и архитектура под вашу руку: прочно, естественно, удобно в быту.</p></article>
+<article class="svc reveal"><span class="num">04</span><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg></div><h3>Дизайн</h3><p>Трендовые текстуры, градиенты и минимализм — под образ и настроение.</p></article>
+<article class="svc reveal"><span class="num">05</span><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.5c0 4.4-3 8.2-7 9.5-4-1.3-7-5.1-7-9.5V6z"/><path d="M9 12l2 2 4-4"/></svg></div><h3>Укрепление</h3><p>Прочность и ухоженный вид даже после снятия покрытия.</p></article>
+<article class="svc reveal"><span class="num">06</span><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.3-7-9.2A3.8 3.8 0 0112 8a3.8 3.8 0 017 2.8C19 15.7 12 20 12 20z"/></svg></div><h3>Уход</h3><p>Восстанавливающие процедуры для ногтей и кожи рук между визитами.</p></article></div>
+    </div>
+  </section>
+
+  <section id="why" class="why-sec">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">Почему мы</div>
+          <h2>Спокойно, аккуратно<br>и по делу</h2>
+        </div>
+        <p>Четыре причины, по которым к нам возвращаются — и приводят близких.</p>
+      </div>
+      <div class="why-grid"><div class="adv reveal"><span class="n">01</span><div><h3>Следим за трендами</h3><p>Смотрим, что актуально, и адаптируем идеи под вашу длину и стиль.</p></div></div>
+<div class="adv reveal"><span class="n">02</span><div><h3>Чистая работа</h3><p>Аккуратные боковые линии и тонкое покрытие без «толстого» слоя.</p></div></div>
+<div class="adv reveal"><span class="n">03</span><div><h3>Только по записи</h3><p>Время закреплено за вами — без спешки и ожидания в очереди.</p></div></div>
+<div class="adv reveal"><span class="n">04</span><div><h3>Удобная локация</h3><p>Орджоникидзе, 7/1 — центр города, рядом с остановками.</p></div></div></div>
+    </div>
+  </section>
+
+  <section id="visit">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">Как записаться</div>
+          <h2>Три шага —<br>и вы на месте</h2>
+        </div>
+        <p>Никаких сложных форм и подтверждений. Всё решается одним звонком.</p>
+      </div>
+      <div class="steps">
+        <div class="step reveal"><div class="n">01</div><h3>Позвоните</h3><p>Скажите, какая услуга нужна и когда вам удобно. Подскажем по времени и стоимости.</p></div>
+        <div class="step reveal"><div class="n">02</div><h3>Выберите время</h3><p>Согласуем слот, который подходит вам, и закрепим его за вами.</p></div>
+        <div class="step reveal"><div class="n">03</div><h3>Приходите</h3><p>Встретим по адресу ул. Орджоникидзе, 7/1. Всё готово — остаётся только получить результат.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews">
+    <div class="wrap">
+      <div class="rev reveal">
+        <div class="rev-l">
+          <div class="kicker">Первый визит</div>
+          <div class="card-mark" style="width:64px;height:64px;border-radius:18px;font-size:24px">MT</div>
+          <p style="margin-top:14px">Познакомимся и подберём то, что подойдёт именно вам.</p>
+        </div>
+        <div class="rev-r">
+          <h3>Начните с простого</h3>
+          <p>Позвоните или напишите — сориентируем по времени, услугам и стоимости. Без навязывания и обязательств.</p>
+          <a class="rev-link" href="tel:+79248669716">Позвонить <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3.5h3l1.6 4-2 1.5a12 12 0 005.9 5.9l1.5-2 4 1.6v3a2 2 0 01-2.2 2A16.5 16.5 0 013.5 5.7 2 2 0 016.5 3.5z"/></svg></a>
+          <div class="quote">«Детали решают: даже самый простой образ меняется, когда руки выглядят ухоженно.»</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacts">
+    <div class="wrap contact">
+      <div>
+        <div class="kicker">Контакты</div>
+        <h2>Ждём вас<br>в MariTrend</h2>
+        <p class="lead">Позвоните или постройте маршрут — мы на связи и готовы подобрать удобное время.</p>
+        <div class="c-list">
+          <div class="c-item"><div class="ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 10-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg></div><div><span>Адрес</span><b>Якутск, ул. Орджоникидзе, 7/1</b></div></div>
+          <div class="c-item"><div class="ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3.5h3l1.6 4-2 1.5a12 12 0 005.9 5.9l1.5-2 4 1.6v3a2 2 0 01-2.2 2A16.5 16.5 0 013.5 5.7 2 2 0 016.5 3.5z"/></svg></div><div><span>Телефон</span><b><a href="tel:+79248669716">+7 (924) 866-97-16</a></b></div></div>
+          <div class="c-item"><div class="ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></div><div><span>Режим работы</span><b>По предварительной записи</b></div></div>
+        </div>
+        <div class="cta-row"><a class="btn" href="tel:+79248669716"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3.5h3l1.6 4-2 1.5a12 12 0 005.9 5.9l1.5-2 4 1.6v3a2 2 0 01-2.2 2A16.5 16.5 0 013.5 5.7 2 2 0 016.5 3.5z"/></svg>Позвонить</a>
+        <a class="btn ghost" href="https://yandex.ru/maps/?text=MariTrend%20%D1%83%D0%BB.%20%D0%9E%D1%80%D0%B4%D0%B6%D0%BE%D0%BD%D0%B8%D0%BA%D0%B8%D0%B4%D0%B7%D0%B5%2C%207/1%20%D0%AF%D0%BA%D1%83%D1%82%D1%81%D0%BA" target="_blank" rel="noopener">Построить маршрут</a></div>
+      </div>
+      <div class="map">
+        <div class="pin"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 10-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg></div>
+        <div class="map-tag"><b>ул. Орджоникидзе, 7/1</b><a href="https://yandex.ru/maps/?text=MariTrend%20%D1%83%D0%BB.%20%D0%9E%D1%80%D0%B4%D0%B6%D0%BE%D0%BD%D0%B8%D0%BA%D0%B8%D0%B4%D0%B7%D0%B5%2C%207/1%20%D0%AF%D0%BA%D1%83%D1%82%D1%81%D0%BA" target="_blank" rel="noopener">Открыть карту</a></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap f-in">
+    <div class="f-brand"><span class="mark">MT</span><span>© <span id="y">2026</span> MariTrend · Якутск</span></div>
+    <p class="f-note">Информация на странице носит ознакомительный характер. Уточняйте услуги и время по телефону.</p>
+    <a href="https://danilgabysev12-star.github.io/D.Studio/" target="_blank" rel="noopener">Сайт от D.Studio</a>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var hdr=document.getElementById('hdr');
+  window.addEventListener('scroll',function(){hdr.classList.toggle('scrolled',window.scrollY>12)},{passive:true});
+  var b=document.getElementById('burger'),m=document.getElementById('mob');
+  if(b&&m){
+    b.addEventListener('click',function(){
+      var open=m.classList.toggle('open');b.setAttribute('aria-expanded',open?'true':'false');
+      b.setAttribute('aria-label',open?'Закрыть меню':'Открыть меню');
+    });
+    m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){m.classList.remove('open');b.setAttribute('aria-expanded','false');})});
+  }
+  var els=document.querySelectorAll('.reveal');
+  if('IntersectionObserver'in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})
+    },{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+    els.forEach(function(el){io.observe(el)});
+  }else{els.forEach(function(el){el.classList.add('in')})}
+  var y=document.getElementById('y');if(y)y.textContent=new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
