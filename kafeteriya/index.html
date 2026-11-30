@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Кафетерия — кофейня в Якутск</title>
+<meta name="description" content="Кафетерия — кофейня в Якутск, просп. Ленина, 20, ТЦ «Глобус-центр». Кафетерия — кофейня в «Глобус-центре». Забежать на пять минут за кофе или сесть поработать: и то, и другое здесь нормаль">
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#faf6ef">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Кафетерия — кофейня в Якутск">
+<meta property="og:description" content="Кафетерия — кофейня в «Глобус-центре». Забежать на пять минут за кофе или сесть поработать: и то, и другое здесь нормально.">
+<meta property="og:locale" content="ru_RU">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23b4552d'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='34' fill='%23fff8f3' text-anchor='middle'%3EК%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "CafeOrCoffeeShop",
+  "name": "Кафетерия",
+  "description": "Кафетерия — кофейня в «Глобус-центре». Забежать на пять минут за кофе или сесть поработать: и то, и другое здесь нормально.",
+  "address": {"@type": "PostalAddress", "streetAddress": "просп. Ленина, 20, ТЦ «Глобус-центр»", "addressLocality": "Якутск", "addressCountry": "RU"},
+  "telephone": "+79148270400",
+  "url": "https://danilgabysev12-star.github.io/ccc/kafeteriya/"
+  , "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.4", "reviewCount": "68"}
+}
+</script>
+<style>
+:root{
+  --bg:#faf6ef; --panel:#ffffff; --panel2:#f2ebdd; --text:#221c16;
+  --muted:#6f6357; --line:rgba(34,28,22,.12); --accent:#b4552d; --accent-ink:#fff8f3;
+  --shadow:0 24px 60px -40px rgba(60,40,20,.45); --r:18px; color-scheme:light;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  -webkit-font-smoothing:antialiased; overflow-x:hidden;
+}
+h1,h2,h3,.display{font-family:Georgia,"Times New Roman",serif; font-weight:400; letter-spacing:-.02em; line-height:1.1; margin:0}
+h1{font-size:clamp(38px,6.4vw,74px)}
+h2{font-size:clamp(28px,4.2vw,46px)}
+h3{font-size:19px; line-height:1.3; margin-bottom:.4em}
+em{font-style:italic; color:var(--accent)}
+p{margin:0 0 1em}
+a{color:inherit}
+img,svg{max-width:100%}
+.wrap{width:min(1120px,calc(100% - 40px)); margin-inline:auto}
+.sec{padding:clamp(56px,8vw,104px) 0; border-top:1px solid var(--line)}
+.eyebrow{font-size:12px; letter-spacing:.16em; text-transform:uppercase; color:var(--accent); font-weight:600; margin:0 0 14px}
+.lead{font-size:clamp(17px,2vw,20px); color:var(--muted); max-width:60ch}
+.muted{color:var(--muted)}
+
+/* header */
+.top{position:sticky; top:0; z-index:50; backdrop-filter:blur(14px); background:color-mix(in srgb,var(--bg) 82%,transparent); border-bottom:1px solid var(--line)}
+.top-in{display:flex; align-items:center; gap:18px; min-height:72px}
+.brand{display:flex; align-items:center; gap:11px; text-decoration:none; margin-right:auto}
+.brand-mark{width:38px; height:38px; border-radius:11px; background:var(--accent); color:var(--accent-ink); display:grid; place-items:center; font-family:Georgia,serif; font-size:20px}
+.brand-txt{display:flex; flex-direction:column; line-height:1.15}
+.brand-txt b{font-size:16px; letter-spacing:-.01em}
+.brand-txt span{font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--muted)}
+.nav{display:flex; gap:26px; font-size:14.5px}
+.nav a{text-decoration:none; color:var(--muted); padding:6px 0; border-bottom:1px solid transparent; transition:.2s}
+.nav a:hover,.nav a:focus-visible{color:var(--text); border-color:var(--accent)}
+.top-tel{font-size:14.5px; font-weight:600; text-decoration:none; padding:11px 18px; border:1px solid var(--line); border-radius:999px; white-space:nowrap; transition:.2s}
+.top-tel:hover{border-color:var(--accent); color:var(--accent)}
+.burger{display:none; width:44px; height:44px; border:1px solid var(--line); border-radius:12px; background:transparent; color:var(--text); cursor:pointer}
+.burger span{display:block; width:18px; height:1.5px; background:currentColor; margin:4px auto}
+
+/* hero */
+.hero{padding:clamp(44px,7vw,92px) 0 clamp(40px,6vw,72px); position:relative}
+.hero::after{content:""; position:absolute; inset:auto -20% 20% auto; width:520px; height:520px; background:radial-gradient(circle,color-mix(in srgb,var(--accent) 22%,transparent),transparent 62%); filter:blur(10px); pointer-events:none; z-index:0}
+.hero-grid{display:grid; grid-template-columns:1.35fr .65fr; gap:clamp(24px,4vw,56px); align-items:start; position:relative; z-index:1}
+.hero h1{margin:0 0 22px}
+.hero h1 span{display:block; font-size:.42em; letter-spacing:.02em; color:var(--muted); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; margin-top:18px; line-height:1.5}
+.cta-row{display:flex; flex-wrap:wrap; gap:12px; margin:28px 0 22px}
+.btn{display:inline-flex; align-items:center; gap:9px; padding:15px 26px; border-radius:999px; text-decoration:none; font-size:15px; font-weight:600; border:1px solid transparent; transition:.2s}
+.btn-primary{background:var(--accent); color:var(--accent-ink); box-shadow:0 16px 34px -18px color-mix(in srgb,var(--accent) 70%,transparent)}
+.btn-primary:hover{transform:translateY(-2px)}
+.btn-ghost{border-color:var(--line); color:var(--text)}
+.btn-ghost:hover{border-color:var(--accent); color:var(--accent)}
+.hero-meta{display:flex; flex-wrap:wrap; gap:9px; align-items:center}
+.pill{display:inline-flex; align-items:center; gap:7px; padding:8px 14px; border-radius:999px; border:1px solid var(--line); font-size:13.5px; background:color-mix(in srgb,var(--panel) 60%,transparent)}
+.pill b{font-size:15px}
+.pill span:first-of-type{color:var(--accent)}
+.pill-muted{color:var(--muted)}
+.pill-soft{background:color-mix(in srgb,var(--accent) 14%,transparent); border-color:color-mix(in srgb,var(--accent) 34%,transparent); color:var(--accent); font-weight:600}
+.visitor{background:var(--panel); border:1px solid var(--line); border-radius:var(--r); padding:22px; box-shadow:var(--shadow); position:relative}
+.visitor::before{content:""; position:absolute; inset:0; border-radius:var(--r); background:linear-gradient(160deg,color-mix(in srgb,var(--accent) 16%,transparent),transparent 55%); pointer-events:none}
+.visitor-head{display:flex; align-items:center; gap:12px; padding-bottom:14px; border-bottom:1px dashed var(--line); margin-bottom:14px}
+.visitor-mark{width:42px; height:42px; border-radius:12px; background:linear-gradient(150deg,var(--accent),color-mix(in srgb,var(--accent) 55%,#000)); color:var(--accent-ink); display:grid; place-items:center; font-family:Georgia,serif; font-size:21px; flex:none}
+.visitor-head b{display:block; font-size:15px}
+.visitor-head small{color:var(--muted); font-size:12px; letter-spacing:.1em; text-transform:uppercase}
+.visitor-rating{font-family:Georgia,serif; font-size:34px; line-height:1; margin:6px 0 4px}
+.visitor-rating small{font-family:-apple-system,sans-serif; font-size:12.5px; color:var(--muted); display:block; margin-top:6px; letter-spacing:.02em}
+.visitor dl{margin:14px 0 0; font-size:14px}
+.visitor dt{color:var(--muted); font-size:11.5px; letter-spacing:.12em; text-transform:uppercase; margin-top:11px}
+.visitor dd{margin:3px 0 0}
+.visitor .mini{display:inline-flex; margin-top:16px; width:100%; justify-content:center; font-size:14px; padding:12px 16px}
+
+/* services */
+.svc-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:1px; background:var(--line); border:1px solid var(--line); border-radius:var(--r); overflow:hidden; margin-top:34px}
+.svc{background:var(--bg); padding:26px 24px; transition:.25s}
+.svc:hover{background:var(--panel)}
+.svc-n,.why-n{display:block; font-size:11.5px; letter-spacing:.18em; color:var(--accent); margin-bottom:12px; font-weight:600}
+.svc p,.why p,.step p{margin:0; color:var(--muted); font-size:14.5px}
+
+/* why */
+.split{display:grid; grid-template-columns:1fr 1fr; gap:clamp(24px,4vw,56px); align-items:start}
+.why-grid{display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:30px}
+.why{background:var(--panel); border:1px solid var(--line); border-radius:var(--r); padding:22px}
+.why h3{font-size:17px}
+
+/* steps */
+.steps{display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:32px; counter-reset:s}
+.step{position:relative; padding:24px; border-radius:var(--r); border:1px solid var(--line); background:linear-gradient(170deg,var(--panel),transparent)}
+.step-n{font-family:Georgia,serif; font-size:40px; color:color-mix(in srgb,var(--accent) 55%,transparent); display:block; line-height:1; margin-bottom:14px}
+
+/* quote */
+.quote-card{background:var(--panel); border:1px solid var(--line); border-radius:var(--r); padding:30px; box-shadow:var(--shadow)}
+.quote-mark{font-family:Georgia,serif; font-size:56px; line-height:.6; color:var(--accent); margin:0 0 14px}
+.quote-text{font-family:Georgia,serif; font-size:22px; line-height:1.4; margin-bottom:16px}
+.quote-by{font-size:13px; color:var(--muted); letter-spacing:.04em; margin:0}
+
+/* contacts */
+.contacts{display:grid; grid-template-columns:1fr 1fr; gap:clamp(24px,4vw,48px); align-items:center}
+.contact-list{list-style:none; padding:0; margin:24px 0 0}
+.contact-list li{display:grid; grid-template-columns:120px 1fr; gap:10px; padding:14px 0; border-top:1px solid var(--line); font-size:15px}
+.contact-list li:last-child{border-bottom:1px solid var(--line)}
+.contact-list b{font-size:11.5px; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); font-weight:600; padding-top:3px}
+.contact-strong{font-family:Georgia,serif; font-size:24px; text-decoration:none; color:var(--text)}
+.contact-strong:hover{color:var(--accent)}
+.map{position:relative; border-radius:var(--r); border:1px solid var(--line); overflow:hidden; background:var(--panel2); min-height:330px; display:grid; place-items:center; box-shadow:var(--shadow)}
+.map-grid{position:absolute; inset:0; background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px); background-size:44px 44px; opacity:.65}
+.map-pin{position:relative; display:grid; place-items:center; gap:10px; text-align:center; padding:22px}
+.map-pin i{width:18px; height:18px; border-radius:50%; background:var(--accent); box-shadow:0 0 0 10px color-mix(in srgb,var(--accent) 20%,transparent); display:block}
+.map-pin b{font-size:15px}
+.map-pin small{color:var(--muted); font-size:12.5px}
+.map .btn{position:relative; margin-top:6px}
+
+/* footer */
+.foot{border-top:1px solid var(--line); padding:30px 0; font-size:13px; color:var(--muted)}
+.foot-in{display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between; align-items:center}
+.foot a{color:var(--muted)}
+.foot a:hover{color:var(--accent)}
+.note{font-size:12px; color:var(--muted); opacity:.8}
+
+@media (max-width:980px){
+  .hero-grid{grid-template-columns:1fr}
+  .svc-grid{grid-template-columns:1fr 1fr}
+  .split,.contacts{grid-template-columns:1fr}
+  .visitor{max-width:520px}
+}
+@media (max-width:720px){
+  .nav{display:none}
+  .burger{display:block}
+  .nav.open{display:flex; position:absolute; top:72px; left:0; right:0; flex-direction:column; gap:0; background:var(--panel); border-bottom:1px solid var(--line); padding:10px 24px 18px; font-size:16px}
+  .nav.open a{padding:12px 0; border-bottom:1px solid var(--line)}
+  .top-tel{display:none}
+  .svc-grid,.why-grid,.steps{grid-template-columns:1fr}
+  .contact-list li{grid-template-columns:1fr; gap:2px}
+  .map{min-height:260px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{transition:none!important; animation:none!important}
+}
+</style>
+</head>
+<body>
+<header class="top" id="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#top">
+      <span class="brand-mark">К</span>
+      <span class="brand-txt"><b>Кафетерия</b><span>кофейня · Якутск</span></span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="#services">Услуги</a>
+      <a href="#why">Почему мы</a>
+      <a href="#visit">Как записаться</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <a class="top-tel" href="tel:+79148270400">+79148270400</a>
+    <button class="burger" id="burger" aria-label="Меню" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Якутск · просп. Ленина, 20, ТЦ «Глобус-центр»</p>
+      <h1>Кофе, завтрак <em>и полчаса тишины</em><span>Проспект Ленина, 20 — ТЦ «Глобус-центр». Кофе, завтраки и обеды без пафоса и очередей.</span></h1>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="tel:+79148270400">Позвонить</a>
+        <a class="btn btn-ghost" href="#services">Услуги</a>
+      </div>
+      <div class="hero-meta">
+        <span class="pill"><b>4,4</b><span>★</span><span class="pill-muted">68 отзывов</span></span>
+        
+        <span class="pill pill-muted">Ежедневно, по графику ТЦ</span>
+      </div>
+    </div>
+    <aside class="visitor">
+      <div class="visitor-head">
+        <span class="visitor-mark">К</span>
+        <div><b>Кафетерия</b><small>кофейня</small></div>
+      </div>
+      <p class="visitor-rating">4,4<span style="font-size:14px;color:var(--muted)"> / 5</span><small>68 отзывов на картах</small></p>
+      <dl>
+        <dt>Адрес</dt><dd>просп. Ленина, 20, ТЦ «Глобус-центр», Якутск</dd>
+        <dt>Телефон</dt><dd>+79148270400</dd>
+        <dt>Запись</dt><dd>Ежедневно, по графику ТЦ</dd>
+      </dl>
+      <a class="btn btn-primary mini" href="tel:+79148270400">Позвонить</a>
+    </aside>
+  </div>
+</section>
+
+<section class="sec" id="services">
+  <div class="wrap">
+    <p class="eyebrow">Услуги</p>
+    <h2>Всё, за чем приходят<br><em>в Кафетерия</em></h2>
+    <p class="lead">Подберём под ваш запрос и ритм жизни. Не знаете, что выбрать — позвоните, подскажем по времени и стоимости.</p>
+    <div class="svc-grid">
+      <article class="svc">
+        <span class="svc-n">01</span>
+        <h3>Кофе</h3>
+        <p>Эспрессо, капучино, фильтр — зерно подбираем под вкус, а не под прайс.</p>
+      </article>
+      <article class="svc">
+        <span class="svc-n">02</span>
+        <h3>Завтраки</h3>
+        <p>Сырники, каши, омлеты: спокойно позавтракать до работы или учёбы.</p>
+      </article>
+      <article class="svc">
+        <span class="svc-n">03</span>
+        <h3>Обеды</h3>
+        <p>Салаты, супы и горячее — сытно и без долгого ожидания.</p>
+      </article>
+      <article class="svc">
+        <span class="svc-n">04</span>
+        <h3>Десерты</h3>
+        <p>Свежая выпечка и классика, которую берут к кофе.</p>
+      </article>
+      <article class="svc">
+        <span class="svc-n">05</span>
+        <h3>Не кофе</h3>
+        <p>Какао, матча, лимонады — для тех, кто кофе не пьёт.</p>
+      </article>
+      <article class="svc">
+        <span class="svc-n">06</span>
+        <h3>С собой</h3>
+        <p>Стакан в руки, если времени только на напиток у стойки.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="why">
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow">Почему мы</p>
+      <h2>Спокойно, аккуратно<br><em>и по делу</em></h2>
+      <p class="lead">Кофейня в центре города, куда заходят и на пять минут, и на час с ноутбуком.</p>
+    </div>
+    <div class="why-grid">
+      <article class="why">
+        <span class="why-n">01</span>
+        <h3>Центр</h3>
+        <p>Проспект Ленина, 20 — рядом с работой, учёбой и делами.</p>
+      </article>
+      <article class="why">
+        <span class="why-n">02</span>
+        <h3>28 мест</h3>
+        <p>Небольшой зал: не шумно, есть где сесть.</p>
+      </article>
+      <article class="why">
+        <span class="why-n">03</span>
+        <h3>Быстро</h3>
+        <p>Навынос и обеды без ожидания в очереди.</p>
+      </article>
+      <article class="why">
+        <span class="why-n">04</span>
+        <h3>Каждый день</h3>
+        <p>Работаем по графику торгового центра.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="visit">
+  <div class="wrap">
+    <p class="eyebrow">Как записаться</p>
+    <h2>Три шага — <em>и вы на месте</em></h2>
+    <div class="steps">
+      <article class="step">
+        <span class="step-n">01</span>
+        <h3>Выберите время</h3>
+        <p>Позвоните или напишите — подскажем, есть ли свободные места и что готовим сегодня.</p>
+      </article>
+      <article class="step">
+        <span class="step-n">02</span>
+        <h3>Забронируйте стол</h3>
+        <p>Оставим место на нужное время, в том числе на компанию.</p>
+      </article>
+      <article class="step">
+        <span class="step-n">03</span>
+        <h3>Приходите</h3>
+        <p>Ждём по адресу просп. Ленина, 20. Меню и напитки уже готовы.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="reviews">
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow">Репутация</p>
+      <h2>4,4 / 5 — <em>и это не случайность</em></h2>
+      <p class="lead">68 отзывов на картах. Рейтинг складывается из реальных визитов: посмотрите отзывы и фотографии работ, прежде чем записываться.</p>
+      <p><a class="btn btn-ghost" href="https://yandex.ru/maps/?text=Кафетерия%20просп.%20Ленина,%2020,%20ТЦ%20«Глобус-центр»%20Якутск" target="_blank" rel="noopener">Смотреть отзывы на картах →</a></p>
+    </div>
+    <div class="quote-card">
+      <p class="quote-mark">“</p>
+      <p class="quote-text">Хорошая кофейня запоминается не зерном, а тем, как вас встретили.</p>
+      <p class="quote-by">— Кафетерия, Якутск</p>
+    </div>
+  </div>
+</section>
+<section class="sec" id="contacts">
+  <div class="wrap contacts">
+    <div>
+      <p class="eyebrow">Контакты</p>
+      <h2>Ждём вас<br><em>в Кафетерия</em></h2>
+      <p class="lead">Позвоните или постройте маршрут — мы на связи и подберём удобное время.</p>
+      <ul class="contact-list">
+        <li><b>Адрес</b><span>Якутск, просп. Ленина, 20, ТЦ «Глобус-центр»</span></li>
+        <li><b>Телефон</b><a class="contact-strong" href="tel:+79148270400">+79148270400</a></li>
+        <li><b>Режим</b><span>Ежедневно, по графику ТЦ</span></li>
+      </ul>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="tel:+79148270400">Позвонить</a>
+        <a class="btn btn-ghost" href="https://yandex.ru/maps/?text=Кафетерия%20просп.%20Ленина,%2020,%20ТЦ%20«Глобус-центр»%20Якутск" target="_blank" rel="noopener">Построить маршрут</a>
+      </div>
+    </div>
+    <div class="map">
+      <div class="map-grid"></div>
+      <div class="map-pin">
+        <i></i>
+        <b>просп. Ленина, 20, ТЦ «Глобус-центр»</b>
+        <small>Якутск · Кафетерия</small>
+        <a class="btn btn-ghost" href="https://yandex.ru/maps/?text=Кафетерия%20просп.%20Ленина,%2020,%20ТЦ%20«Глобус-центр»%20Якутск" target="_blank" rel="noopener">Открыть карту</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <span>© 2026 Кафетерия · Якутск</span>
+    <span class="note">Демо-макет: услуги, цены и режим работы уточняйте у компании.</span>
+    <a href="https://danilgabysev12-star.github.io/D.Studio/" target="_blank" rel="noopener">Сайт от D.Studio</a>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var b=document.getElementById('burger'),n=document.getElementById('nav');
+  if(!b||!n)return;
+  b.addEventListener('click',function(){
+    var open=n.classList.toggle('open');
+    b.setAttribute('aria-expanded',open?'true':'false');
+  });
+  n.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&n.classList.contains('open')){
+      n.classList.remove('open'); b.setAttribute('aria-expanded','false');
+    }
+  });
+})();
+</script>
+</body>
+</html>
